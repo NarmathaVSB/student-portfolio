@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap');
+:root{--ink:#172033;--muted:#687386;--blue:#536dfe;--pale:#f3f5ff;--line:#e7eaf2}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:'DM Sans',Arial,sans-serif;background:linear-gradient(135deg,#fbfcff,#f4f6ff);min-height:100vh;display:flex;flex-direction:column}
+.site-header{width:min(1080px,calc(100% - 40px));margin:0 auto;padding:26px 0;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.brand{text-decoration:none;color:var(--ink);font-family:Manrope,sans-serif;font-weight:800;font-size:1.2rem}
+nav{display:flex;gap:26px}nav a,.text-link{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem}nav a:hover,nav a[aria-current=page]{color:var(--blue)}
+.hero,.page{width:min(900px,calc(100% - 40px));margin:auto;padding:75px 0 90px}.hero{text-align:center}.page{max-width:760px}
+.eyebrow{font-size:.76rem;letter-spacing:.17em;font-weight:700;color:var(--blue)}
+h1{font:800 clamp(2.5rem,7vw,4.8rem)/1.08 Manrope,Arial,sans-serif;letter-spacing:-.055em;margin:18px 0}
+h1 span{color:var(--blue)}.intro{max-width:620px;margin:22px auto;color:var(--muted);font-size:1.12rem;line-height:1.8}.page .intro{margin:22px 0}
+.actions{display:flex;align-items:center;justify-content:center;gap:25px;margin:32px 0 65px}
+.button{display:inline-block;background:var(--blue);color:white;text-decoration:none;padding:14px 22px;border-radius:10px;font-weight:700;box-shadow:0 8px 20px #536dfe33}.button:hover{background:#4058e8}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left}
+.features article,.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:25px;box-shadow:0 12px 35px #25345b0a}
+.symbol{font-size:1.6rem;color:var(--blue)}h2{font:700 1.15rem Manrope,Arial,sans-serif}.features p,.panel p,.panel li{color:var(--muted);line-height:1.7}
+.panel{margin:32px 0} .panel ul{padding-left:22px}.note{font-size:.9rem}
+footer{margin-top:auto;text-align:center;padding:25px 15px;color:#8992a3;font-size:.85rem;border-top:1px solid var(--line)}
+.not-found{text-align:center}.not-found .intro{margin-bottom:30px}
+@media(max-width:650px){.site-header{flex-direction:column;padding:22px 0}nav{gap:18px}.hero,.page{padding:48px 0 65px}.features{grid-template-columns:1fr}.actions{flex-direction:column;margin-bottom:45px}h1{font-size:2.8rem}}
